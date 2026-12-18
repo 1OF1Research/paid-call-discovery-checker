@@ -1,0 +1,18 @@
+# Synthetic shape fixture on example.invalid. Not a real service, not a quote.
+tier=discovery-only
+card_status=sample
+serviceName=Example
+description=A synthetic paid check that names its input, its output, and the terms a buyer reads before paying.
+resource=https://example.invalid/check
+type=http
+x402Version=2
+scheme=exact
+network=eip155:8453
+amount=10000
+asset=0x0000000000000000000000000000000000000001
+payTo=0x0000000000000000000000000000000000000002
+maxTimeoutSeconds=60
+lastUpdated=2026-12-16T00:00:00Z
+source_url=https://example.invalid/record
+source_checked=2026-12-16
+social_proof=none

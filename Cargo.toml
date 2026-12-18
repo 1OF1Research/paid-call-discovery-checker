@@ -1,0 +1,10 @@
+[package]
+name = "paid-call-discovery-checker"
+version = "0.1.0"
+edition = "2021"
+description = "A small checker for paid-call discovery cards: shape, dates, amounts, and field names, with its limits stated plainly."
+license = "MIT"
+
+[[bin]]
+name = "paid-call-discovery-checker"
+path = "src/main.rs"
